@@ -2,7 +2,8 @@
 
 > A Python-based performance and risk comparison of Microsoft stock against the S&P 500 benchmark, covering cumulative return, CAGR, volatility, Sharpe ratio, and maximum drawdown.
 
-**Analyst:** [Your Name] | **Tools:** Python, pandas, NumPy, Matplotlib, yfinance | **Period:** 30 Oct 2023 – 27 Oct 2026 (751 trading days)
+**Analyst: Gizealew Tefera 
+**Tools:** Python, pandas, NumPy, Matplotlib, yfinance | **Period:** 30 Oct 2023 – 27 Oct 2026 (751 trading days)
 
 ---
 
@@ -161,6 +162,8 @@ Run all cells from top to bottom. An internet connection is required to download
 
 ## Contact
 
-**[Your Name]** | [LinkedIn URL] | [Email] | [Portfolio/GitHub URL]
+Gizealew Tefera |www.linkedin.com/in/
+gizealew-tefera-201b693a2
+ | gizealewtefera1992@gmail.com 
 
 *Disclaimer: This project is for educational and portfolio purposes only. It is not investment advice.*
